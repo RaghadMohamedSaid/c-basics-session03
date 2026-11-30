@@ -1,0 +1,7 @@
+C:\Users\soedy\Desktop\Tawjeh Round 2\c-basics-session03\c-basics-session03\bin\Debug\c-basics-session03.exe.config
+C:\Users\soedy\Desktop\Tawjeh Round 2\c-basics-session03\c-basics-session03\bin\Debug\c-basics-session03.exe
+C:\Users\soedy\Desktop\Tawjeh Round 2\c-basics-session03\c-basics-session03\bin\Debug\c-basics-session03.pdb
+C:\Users\soedy\Desktop\Tawjeh Round 2\c-basics-session03\c-basics-session03\obj\Debug\c-basics-session03.csproj.AssemblyReference.cache
+C:\Users\soedy\Desktop\Tawjeh Round 2\c-basics-session03\c-basics-session03\obj\Debug\c-basics-session03.csproj.CoreCompileInputs.cache
+C:\Users\soedy\Desktop\Tawjeh Round 2\c-basics-session03\c-basics-session03\obj\Debug\c-basics-session03.exe
+C:\Users\soedy\Desktop\Tawjeh Round 2\c-basics-session03\c-basics-session03\obj\Debug\c-basics-session03.pdb
